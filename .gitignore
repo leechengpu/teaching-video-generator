@@ -1,0 +1,11 @@
+# 產出的影片與投影片快取
+*.mp4
+*_slides/
+examples/output/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
